@@ -1,0 +1,15 @@
+{
+  "name": "git-github-desarrollo",
+  "description": "Código, datos y prácticas del curso de Git y GitHub: proyectos pequeños, comandos reproducibles y comprobaciones para practicar el historial desde cero.",
+  "topics": [
+    "git",
+    "github",
+    "control-versiones",
+    "ramas",
+    "terminal",
+    "pull-request",
+    "web-evento",
+    "aprendizaje"
+  ],
+  "homepage": "https://certidevs.com/particulares/cursos/git/"
+}
