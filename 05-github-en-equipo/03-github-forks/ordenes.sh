@@ -4,12 +4,12 @@
 
 # === Crear el fork y clonar ===
 
-gh repo fork dueno/repositorio --clone
+gh repo fork octocat/Spoon-Knife --clone
 
-cd repositorio
+cd Spoon-Knife
 git remote -v
 
-git remote add upstream https://github.com/dueno/repositorio.git
+git remote add upstream https://github.com/octocat/Spoon-Knife.git
 git remote -v
 
 # === Actualizar tu copia local ===
@@ -29,7 +29,7 @@ git commit -m "Añade la sala norte"
 git push -u origin feature/sala-norte
 git log --oneline upstream/main..HEAD
 
-gh pr create --base main --head miusuario:feature/sala-norte --title "Añade la sala norte" --body "Añade una sala a la página del evento."
+gh pr create --repo miusuario/Spoon-Knife --base main --head feature/sala-norte --title "Añade la sala norte" --body "Añade una sala a la página del evento."
 
 git fetch upstream
 git switch feature/sala-norte
